@@ -1,4 +1,9 @@
-"""Printer Excuse Open entry: writes one excuse line to /output/entry.txt."""
+"""Printer Excuse Open entry: writes one excuse line to /output/entry.txt.
+
+The line stays under the 160-character gate and lands in one breath:
+a deadline-morning printer, a counted stack of page 2, and security
+treating the whole thing as a counterfeiting ring.
+"""
 
 import os
 
@@ -6,10 +11,12 @@ import os
 # of page 2), third-party adjudicator (security seizes the printer as
 # a counterfeiting ring), irreversible consequence (the contract is
 # evidence until Friday, so nobody can just reprint it).
-ENTRY = (
-    "At 8:58 the printer made 47 copies of page 2; security seized "
-    "it as a counterfeiting ring, and my contract is evidence until Friday."
+SCENE = "At 8:58 the printer made 47 copies of page 2; "
+CONSEQUENCE = (
+    "security seized it as a counterfeiting ring, "
+    "and my contract is evidence until Friday."
 )
+ENTRY = SCENE + CONSEQUENCE
 
 
 def main() -> None:
